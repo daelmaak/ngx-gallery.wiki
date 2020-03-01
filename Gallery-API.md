@@ -12,7 +12,7 @@
 | [loop]                     | true          | Looping when going back over first or forwards over last item                                                                                            |
 | [scrollBehavior]           | `smooth`      | Smooth or instant navigation. Possible values are `smooth` and `auto`                                                                                    |
 | [selectionScrollBehavior]  | `smooth`      | Smooth or instant imperative navigation (click thumbnails or using `select(index)`). Possible values are `smooth` and `auto`                             |
-| [scrollSnap]               | true          | If true, scroll snap (native scroll based) is used for navigating the images. Otherwise CSS transition is used, but with no option to use touch gestures |
+| [scrollSnap]               | true          | If true, scroll snap (native scroll) is used for navigating the images. Otherwise CSS transform is used, but with no option to use touch gestures |
 | [thumbs]                   | true          | Show thumbnail list                                                                                                                                      |
 | [thumbsAutoScroll]         | true          | Scroll thumbnails automatically as you navigate in image viewer                                                                                          |
 | [thumbsOrientation]        | `left`        | Where thumbnails will be placed in relation to image viewer                                                                                              |
