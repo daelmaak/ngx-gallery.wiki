@@ -11,7 +11,7 @@
 | [loading]                  | `lazy`        | The way the images load. Possible values are `lazy` and `auto` (browser default)                                                                         |
 | [loop]                     | true          | Looping when going back over first or forwards over last item                                                                                            |
 | [scrollBehavior]           | `smooth`      | Smooth or instant navigation. Possible values are `smooth` and `auto`                                                                                    |
-| [selectionScrollBehavior]  | `smooth`      | Smooth or instant imperative navigation (thumbnails click or using `select(index)`). Possible values are `smooth` and `auto`                             |
+| [selectionScrollBehavior]  | `auto`      | Smooth or instant imperative navigation (thumbnails click or using `select(index)`). Possible values are `smooth` and `auto`                             |
 | [scrollSnap]               | true          | If true, scroll snap (native scroll) is used for navigating the images. Otherwise CSS transform is used, but with no option to use touch gestures |
 | [thumbs]                   | true          | Show thumbnail list                                                                                                                                      |
 | [thumbsAutoScroll]         | true          | Scroll thumbnails automatically as you navigate in image viewer                                                                                          |
