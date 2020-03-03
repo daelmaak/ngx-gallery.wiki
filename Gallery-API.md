@@ -6,6 +6,7 @@
 | [selectedItem]             | 0             | Index of an item to be selected initially                                                                                                         |
 | [arrows]                   | true          | Show left and right icons to navigate between images                                                                                              |
 | [imageCounter]             | true          | Show image counter in the image area                                                                                                              |
+| [imageCounterOrientation]  | `top`         | Should image counter be on `top` or `bottom` of image viewer?                                                                                     |
 | [imageFit]                 | `contain`     | background-size - either `contain` or `cover`                                                                                                     |
 | [imageTemplate]            |               | Custom template for gallery items                                                                                                                 |
 | [loading]                  | `lazy`        | The way the images load. Possible values are `lazy` and `auto` (browser default)                                                                  |
