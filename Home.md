@@ -1,15 +1,23 @@
 # Angular 8+ Image Gallery (Still in alpha!)
 
-Performant and easy to use, responsive image galllery
+Performant, responsive, easy to use gallery
 
 [**DEMO**](https://daelmaak.github.io/ngx-imagery/)
 
-## Why another gallery?
+[**Stackblitz**](https://stackblitz.com/edit/ngx-imagery)
 
-- Great performance and feel on mobile due to leverage of native scroll
-- Built with mobile first philosophy in mind
+## Why ngx-imagery
+
+- Great performance and feel both on mobile and desktop
 - Very small - gallery itself has just 5kB gzipped!
-- Easy to use
+- Easy to use and customize
+
+## List of notable features
+
+- Great swipe experience on mobile, both Android and iOS
+- Out of the box support of youtube and generic videos
+- Lazy loading of all assets mentioned above
+- Customizable item, thumbnail, loading screen and navigation arrows
 
 ## Installation
 
@@ -64,4 +72,10 @@ npm run build
 
 ```
 npm start
+```
+
+### Test
+
+```
+npm test
 ```
