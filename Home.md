@@ -6,11 +6,7 @@ Performant, responsive, easy to use gallery
 
 [**Stackblitz**](https://stackblitz.com/edit/ngx-imagery)
 
-## Why ngx-imagery
-
-- Great performance and feel both on mobile and desktop
-- Very small - gallery itself has just 5kB gzipped!
-- Easy to use and customize
+[**Repository**](https://github.com/daelmaak/ngx-imagery/tree/master/projects/gallery)
 
 ## List of notable features
 
