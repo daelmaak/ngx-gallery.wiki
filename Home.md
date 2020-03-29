@@ -2,7 +2,7 @@
 
 Performant, responsive, easy to use gallery
 
-[**DEMO**](https://daelmaak.github.io/ngx-imagery/)
+[**Demo**](https://daelmaak.github.io/ngx-imagery/)
 
 [**Stackblitz**](https://stackblitz.com/edit/ngx-imagery)
 
