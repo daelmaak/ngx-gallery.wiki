@@ -5,6 +5,7 @@
 | [items]                    |               | Gallery items to display                                                                                                        |
 | [selectedIndex]            | `0`           | Initially selected item (by its index)                                                                                          |
 | [arrows]                   | `true`        | Show left and right icons to navigate between images                                                                            |
+| [descriptions]             | `false`       | Displayes item descriptions if any are present in `GalleryItem`                                                                 |
 | [imageCounter]             | `true`        | Show image counter in the image area                                                                                            |
 | [imageCounterOrientation]  | `'top'`       | Should image counter be on `top` or `bottom` of image viewer?                                                                   |
 | [itemTemplate]             |               | Custom template for gallery items                                                                                               |
@@ -25,6 +26,7 @@
 | [thumbTemplate]            |               | Custom template for thumbnail items                                                                                             |
 | (imageClick)               |               | Emits `ImageClickEvent` image click. This event is not emitted when user clicks video or iframe.                                |
 | (thumbClick)               |               | Emits DOM event upon thumb click                                                                                                |
+| (descriptionClick)         |               | Emits DOM event upon description click                                                                                          |
 | (selection)                |               | Emits selected `GalleryItem`                                                                                                    |
 | next()                     |               | Selects (navigates to) next item                                                                                                |
 | prev()                     |               | Selects (navigates to) previous item                                                                                            |
@@ -32,10 +34,11 @@
 
 ## GalleryItem
 
-| Property  | Type      | Description                                             |
-| --------- | --------- | ------------------------------------------------------- |
-| src       | `string`  | Url of displayed media                                  |
-| thumbSrc? | `string`  | Thumbnail url. If none provided, `src` is taken instead |
-| alt?      | `string`  | Text for `alt` attribute                                |
-| video?    | `boolean` | Makes item to be rendered as HTML video                 |
-| data?     | `any`     | Custom data                                             |
+| Property     | Type      | Description                                                    |
+| ------------ | --------- | -------------------------------------------------------------- |
+| src          | `string`  | Url of displayed media                                         |
+| thumbSrc?    | `string`  | Thumbnail url. If none provided, `src` is taken instead        |
+| description? | `string`  | Item description to be displayed on top of the displayed media |
+| alt?         | `string`  | Text for `alt` attribute                                       |
+| video?       | `boolean` | Makes item to be rendered as HTML video                        |
+| data?        | `any`     | Custom data                                                    |
