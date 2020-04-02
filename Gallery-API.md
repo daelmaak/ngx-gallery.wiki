@@ -6,6 +6,8 @@
 | [selectedIndex]            | `0`           | Initially selected item (by its index)                                                                                          |
 | [arrows]                   | `true`        | Show left and right icons to navigate between images                                                                            |
 | [descriptions]             | `false`       | Displayes item descriptions if any are present in `GalleryItem`                                                                 |
+| [errorText]                |               | Text to be shown when media loading failed                                                                                      |
+| [errorTemplate]            |               | Custom item template for media that failed to load                                                                              |
 | [imageCounter]             | `true`        | Show image counter in the image area                                                                                            |
 | [imageCounterOrientation]  | `'top'`       | Should image counter be on `top` or `bottom` of image viewer?                                                                   |
 | [itemTemplate]             |               | Custom template for gallery items                                                                                               |
@@ -16,14 +18,15 @@
 | [prevArrowTemplate]        |               | Custom template for arrow navigating to previous items                                                                          |
 | [nextArrowTemplate]        |               | Custom template for arrow navigating to next items                                                                              |
 | [thumbs]                   | `true`        | Show thumbnail list                                                                                                             |
-| [thumbsAutoScroll]         | `true`        | Scroll thumbnails automatically as you navigate in image viewer                                                                 |
-| [thumbsOrientation]        | `'left'`      | Where thumbnails will be placed in relation to image viewer                                                                     |
 | [thumbsArrows]             | `true`        | Show arrows to navigate thumbnails                                                                                              |
 | [thumbsArrowSlideByLength] |               | By how far the thumbnails are scrolled when using arrows                                                                        |
+| [thumbsAutoScroll]         | `true`        | Scroll thumbnails automatically as you navigate in image viewer                                                                 |
+| [thumbsOrientation]        | `'left'`      | Where thumbnails will be placed in relation to image viewer                                                                     |
+| [thumbsObjectFit]          | `'cover'`     | CSS object-fit of thumbnail image: `contain` or `cover`                                                                         |
 | [thumbsScrollBehavior]     | `'smooth'`    | Smooth or instant navigation in thumbnails. Possible values are `smooth` and `auto`                                             |
 | [thumbsOverscrollBehavior] | `'auto'`      | Scroll document when overscrolling in thumbnails. Possible values are `contain` and `auto`                                      |
-| [thumbsObjectFit]          | `'cover'`     | CSS object-fit of thumbnail image: `contain` or `cover`                                                                         |
 | [thumbTemplate]            |               | Custom template for thumbnail items                                                                                             |
+| [thumbErrorTemplate]       |               | Custom template for thumbnail items, that failed to load                                                                        |
 | (imageClick)               |               | Emits `ImageClickEvent` image click. This event is not emitted when user clicks video or iframe.                                |
 | (thumbClick)               |               | Emits DOM event upon thumb click                                                                                                |
 | (descriptionClick)         |               | Emits DOM event upon description click                                                                                          |
