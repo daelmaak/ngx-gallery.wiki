@@ -21,7 +21,6 @@
 | [thumbsArrows]             | `true`        | Show arrows to navigate thumbnails                                                                                              |
 | [thumbsArrowSlideByLength] |               | By how far the thumbnails are scrolled when using arrows                                                                        |
 | [thumbsScrollBehavior]     | `'smooth'`    | Smooth or instant navigation in thumbnails. Possible values are `smooth` and `auto`                                             |
-| [thumbsOverscrollBehavior] | `'auto'`      | Scroll document when overscrolling in thumbnails. Possible values are `contain` and `auto`                                      |
 | [thumbsObjectFit]          | `'cover'`     | CSS object-fit of thumbnail image: `contain` or `cover`                                                                         |
 | [thumbTemplate]            |               | Custom template for thumbnail items                                                                                             |
 | (imageClick)               |               | Emits `ImageClickEvent` image click. This event is not emitted when user clicks video or iframe.                                |
