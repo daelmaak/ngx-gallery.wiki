@@ -11,8 +11,9 @@
 | [itemTemplate]             |               | Custom template for gallery items                                                                                               |
 | [objectFit]                | `'contain'`   | CSS object-fit of either img or video - either `contain` or `cover`                                                             |
 | [loading]                  | `'lazy'`      | The way the images load. Possible values are `lazy` and `auto` (browser default)                                                |
-| [loadingTemplate]          |               | Custom template for loading screen. Both for individual gallery items and for whole gallery when waiting for items to be loaded |
 | [loop]                     | `true`        | Looping when going back over first or forwards over last item                                                                   |
+| [loadingTemplate]          |               | Custom template for loading screen. Both for individual gallery items and for whole gallery when waiting for items to be loaded |
+| [errorTemplate]            |               | Custom template for error screen. Displayed when image failed to load                                                           |
 | [prevArrowTemplate]        |               | Custom template for arrow navigating to previous items                                                                          |
 | [nextArrowTemplate]        |               | Custom template for arrow navigating to next items                                                                              |
 | [thumbs]                   | `true`        | Show thumbnail list                                                                                                             |
@@ -23,6 +24,9 @@
 | [thumbsScrollBehavior]     | `'smooth'`    | Smooth or instant navigation in thumbnails. Possible values are `smooth` and `auto`                                             |
 | [thumbsObjectFit]          | `'cover'`     | CSS object-fit of thumbnail image: `contain` or `cover`                                                                         |
 | [thumbTemplate]            |               | Custom template for thumbnail items                                                                                             |
+| [thumbErrorTemplate]       |               | Custom template for thumbnails that failed to load                                                                              |
+| [prevThumbsArrowTemplate]  |               | Custom template for previous items arrow in thumbnail list                                                                      |
+| [nextThumbsArrowTemplate]  |               | Custom template for next items arrow in thumbnail list                                                                          |
 | (imageClick)               |               | Emits `ImageClickEvent` image click. This event is not emitted when user clicks video or iframe.                                |
 | (thumbClick)               |               | Emits DOM event upon thumb click                                                                                                |
 | (descriptionClick)         |               | Emits DOM event upon description click                                                                                          |
