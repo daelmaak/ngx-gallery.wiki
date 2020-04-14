@@ -6,6 +6,7 @@
 | [selectedIndex]            | `0`           | Initially selected item (by its index)                                                                                          |
 | [arrows]                   | `true`        | Show left and right icons to navigate between images                                                                            |
 | [descriptions]             | `false`       | Displayes item descriptions if any are present in `GalleryItem`                                                                 |
+| [gestures]                 | `true`        | Touch and mouse swipes                                                                                                          |
 | [imageCounter]             | `true`        | Show image counter in the image area                                                                                            |
 | [imageCounterOrientation]  | `'top'`       | Should image counter be on `top` or `bottom` of image viewer?                                                                   |
 | [itemTemplate]             |               | Custom template for gallery items                                                                                               |
