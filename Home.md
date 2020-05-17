@@ -1,30 +1,17 @@
-# Angular 8+ Image Gallery (Still in alpha!)
+# Doe Gallery
 
-Performant, responsive, easy to use gallery
-
-[**Demo**](https://daelmaak.github.io/ngx-imagery/)
-
-[**Stackblitz**](https://stackblitz.com/edit/ngx-imagery)
-
-[**Repository**](https://github.com/daelmaak/ngx-imagery/tree/master/projects/gallery)
-
-## List of notable features
-
-- Great swipe experience on mobile, both Android and iOS
-- Out of the box support of youtube and generic videos
-- Lazy loading of all assets mentioned above
-- Customizable item, thumbnail, loading screen and navigation arrows
+Performant, responsive, easy to use Angular 8+ gallery
 
 ## Installation
 
-`npm i -S @ngx-imagery/gallery@latest`
+`npm i -S ngx-doe-gallery@latest`
 
 ## Usage
 
 In your ng module
 
 ```
-import { GalleryModule } from '@ngx-imagery/gallery';
+import { GalleryModule } from 'ngx-doe-gallery';
 
 @NgModule({
   imports: [ GalleryModule ]
@@ -32,36 +19,31 @@ import { GalleryModule } from '@ngx-imagery/gallery';
 ...
 ```
 
-In your component class
+In your component
 
 ```
-import { GalleryItem } from '@ngx-imagery/gallery';
+import { GalleryImage } from 'ngx-doe-gallery';
 
 @Component({...})
 export class AppComponent {
-  images: GalleryItem[] = [
-      {
-        src: '/assets/kitten1.jpg'
-      }
-  ]
+  images = [ new GalleryImage('kitten1.jpg') ]
 }
 ```
 
 In your component template
 
 ```
-<ngx-gallery [items]="images"></ngx-gallery>
+<doe-gallery [items]="images"></doe-gallery>
 ```
 
 ## Development
 
-### Build
+### Install dependencies
 
 In the root of the project, run
 
 ```
 npm ci
-npm run build
 ```
 
 ### Serve
