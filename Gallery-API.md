@@ -13,10 +13,11 @@
 | [touchGestures]                | `true`         | Touch swipes                                                                                                                    |
 | [imageCounter]                 | `true`         | Show image counter in the image area                                                                                            |
 | [imageCounterOrientation]      | `'top'`        | Should image counter be on `top` or `bottom` of image viewer?                                                                   |
+| [itemWidth]                    |                | Determines width of individual gallery items. Accepts any valid CSS width value.                                                |
 | [itemTemplate]                 |                | Custom template for gallery items                                                                                               |
 | [objectFit]                    | `'contain'`    | CSS object-fit of either img or video - either `contain` or `cover`                                                             |
 | [loading]                      | `'lazy'`       | The way the images load. Possible values are `lazy` and `auto` (browser default)                                                |
-| [loop]                         | `true`         | Looping when going back over first or forwards over last item                                                                   |
+| [loop]                         | `true`         | Turns on infinite looping for swiping and arrows navigation                                                                     |
 | [loadingTemplate]              |                | Custom template for loading screen. Both for individual gallery items and for whole gallery when waiting for items to be loaded |
 | [arrowTemplate]                |                | Custom template for navigation arrows in the gallery viewer                                                                     |
 | [errorTemplate]                |                | Custom template for error screen. Displayed when image failed to load                                                           |
