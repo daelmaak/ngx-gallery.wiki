@@ -77,3 +77,26 @@
 | galleryLabel    | `'Image Gallery'`           |
 | viewerLabel     | `'Displayed gallery image'` |
 | thumbnailsLabel | `'Gallery thumbnails'`      |
+
+<br />
+
+### Template contexts
+
+---
+
+## ItemTemplateContext
+
+| Property      | Type          |
+| ------------- | ------------- |
+| index         | `number`      |
+| selectedIndex | `number`      |
+| item          | `GalleryItem` |
+| video         | `boolean`     |
+
+## ThumbTemplateContext
+
+| Property      | Type          |
+| ------------- | ------------- |
+| index         | `number`      |
+| selectedIndex | `number`      |
+| item          | `GalleryItem` |
