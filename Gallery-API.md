@@ -70,6 +70,11 @@
 | index    | `number`      |
 | event    | `Event`       |
 
+## [doeMedia]
+
+Used on `<img>` or `<video>` in custom templates so that gallery can track load and error events, and therefore display loading animation or failure. 
+Use it like this `<img src="..." doeMedia>`.
+
 ## Aria
 
 | Property        | Default value               |
