@@ -21,6 +21,7 @@
 | [loadingTemplate]              |                | Custom template for loading screen. Both for individual gallery items and for whole gallery when waiting for items to be loaded |
 | [arrowTemplate]                |                | Custom template for navigation arrows in the gallery viewer                                                                     |
 | [errorTemplate]                |                | Custom template for error screen. Displayed when image failed to load                                                           |
+| [contentTemplate]              |                | Custom template whose content appears in the gallery viewer.                                                                    |
 | [thumbs]                       | `true`         | Show thumbnail list                                                                                                             |
 | [thumbsArrows]                 | `true`         | Show arrows to navigate thumbnails                                                                                              |
 | [thumbsArrowSlideByLength]     |                | By how far the thumbnails are scrolled when using arrows                                                                        |
@@ -72,7 +73,7 @@
 
 ## [doeMedia]
 
-Used on `<img>` or `<video>` in custom templates so that gallery can track load and error events, and therefore display loading animation or failure. 
+Used on `<img>` or `<video>` in custom templates so that gallery can track load and error events, and therefore display loading animation or failure.
 Use it like this `<img src="..." doeMedia>`.
 
 ## Aria
@@ -81,7 +82,6 @@ Use it like this `<img src="..." doeMedia>`.
 | --------------- | --------------------------- |
 | galleryLabel    | `'Image Gallery'`           |
 | viewerLabel     | `'Displayed gallery image'` |
-| thumbnailsLabel | `'Gallery thumbnails'`      |
 
 <br />
 
