@@ -19,6 +19,7 @@
 | [loading]                      | `'lazy'`       | The way the images load. Possible values are `lazy` and `auto` (browser default)                                                |
 | [loop]                         | `true`         | Turns on infinite looping for swiping and arrows navigation                                                                     |
 | [loadingTemplate]              |                | Custom template for loading screen. Both for individual gallery items and for whole gallery when waiting for items to be loaded |
+| [isRtl]                        | `false`        | Right to left mode for sliding and appearance                                                                                   |
 | [arrowTemplate]                |                | Custom template for navigation arrows in the gallery viewer                                                                     |
 | [errorTemplate]                |                | Custom template for error screen. Displayed when image failed to load                                                           |
 | [contentTemplate]              |                | Custom template whose content appears in the gallery viewer.                                                                    |
@@ -78,10 +79,10 @@ Use it like this `<img src="..." doeMedia>`.
 
 ## Aria
 
-| Property        | Default value               |
-| --------------- | --------------------------- |
-| galleryLabel    | `'Image Gallery'`           |
-| viewerLabel     | `'Displayed gallery image'` |
+| Property     | Default value               |
+| ------------ | --------------------------- |
+| galleryLabel | `'Image Gallery'`           |
+| viewerLabel  | `'Displayed gallery image'` |
 
 <br />
 
