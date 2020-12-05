@@ -27,7 +27,7 @@
 | [thumbsArrows]                 | `true`         | Show arrows to navigate thumbnails                                                                                              |
 | [thumbsArrowSlideByLength]     |                | By how far the thumbnails are scrolled when using arrows                                                                        |
 | [thumbsAutoScroll]             | `true`         | Scroll thumbnails automatically as you navigate in image viewer                                                                 |
-| [thumbsOrientation]            | `'left'`       | Where thumbnails will be placed in relation to image viewer                                                                     |
+| [thumbsOrientation]            | `'bottom'`     | Where thumbnails will be placed in relation to image viewer                                                                     |
 | [thumbsObjectFit]              | `'cover'`      | CSS object-fit of thumbnail image: `contain` or `cover`                                                                         |
 | [thumbsScrollBehavior]         | `'smooth'`     | Smooth or instant navigation in thumbnails. Possible values are `smooth` and `auto`                                             |
 | [thumbTemplate]                |                | Custom template for thumbnail items                                                                                             |
