@@ -74,10 +74,10 @@
 | index    | `number`      |
 | event    | `Event`       |
 
-## [doeMedia]
+## [media]
 
 Used on `<img>` or `<video>` in custom templates so that gallery can track load and error events, and therefore display loading animation or failure.
-Use it like this `<img src="..." doeMedia>`.
+Use it like this `<img src="..." media>`.
 
 ## Aria
 
